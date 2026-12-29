@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.narayan.sparkle",
+        "sha256_cert_fingerprints": ["94:35:3D:60:4E:B5:FB:8B:98:21:19:4B:A5:C6:AB:8D:B9:82:6E:40:A2:16:51:7D:D0:EE:B3:AD:8E:97:D8:20"]
+      }
+    }]
