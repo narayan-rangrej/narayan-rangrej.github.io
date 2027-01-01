@@ -1,8 +1,12 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.narayan.sparkle",
-        "sha256_cert_fingerprints": ["C9:9B:00:96:76:CB:61:60:FC:2C:84:61:78:46:7F:25:E8:03:AD:C0:B7:3C:DD:F8:92:91:A8:F1:D8:1E:5A:8E"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.narayan.sparkle",
+      "sha256_cert_fingerprints": [
+        "C9:9B:00:96:76:CB:61:60:FC:2C:84:61:78:46:7F:25:E8:03:AD:C0:B7:3C:DD:F8:92:91:A8:F1:D8:1E:5A:8E"
+      ]
+    }
+  }
+]
