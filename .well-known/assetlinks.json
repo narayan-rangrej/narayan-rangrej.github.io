@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "com.narayan.sparkle",
-        "sha256_cert_fingerprints": ["0B:2B:C8:FE:E3:38:E5:DE:CA:21:32:78:97:B6:DB:19:AE:62:91:0C:7B:47:3A:8B:F3:2C:6E:AC:C5:86:2B:B2"]
+        "sha256_cert_fingerprints": ["C9:9B:00:96:76:CB:61:60:FC:2C:84:61:78:46:7F:25:E8:03:AD:C0:B7:3C:DD:F8:92:91:A8:F1:D8:1E:5A:8E"]
       }
     }]
